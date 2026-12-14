@@ -1,0 +1,789 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUILD EMPIRE — International Luxury Construction & Real Estate</title>
+  <link rel="stylesheet" href="./main.css">
+</head>
+<body>
+
+  <!-- PREMIUM PRELOADER -->
+  <div id="empire-preloader" class="preloader">
+    <div class="preloader-inner">
+      <div class="monogram-ring">
+        <span class="monogram-text">BE</span>
+      </div>
+      <div class="preloader-title">BUILD EMPIRE</div>
+      <div class="preloader-bar"><span class="preloader-progress"></span></div>
+      <div class="preloader-sub">ARCHITECTURAL EXCELLENCE</div>
+    </div>
+  </div>
+
+  <!-- NAVIGATION HEADER -->
+  <header id="main-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="BUILD EMPIRE Home">
+        <span class="logo-emblem">
+          <svg width="26" height="26" viewBox="0 0 32 32" fill="none">
+            <path d="M16 2L29 9.5V22.5L16 30L3 22.5V9.5L16 2Z" stroke="#D4AF37" stroke-width="1.8"/>
+            <path d="M16 8V24M10 12L16 8L22 12M10 20L16 24L22 20" stroke="#D4AF37" stroke-width="1.5"/>
+          </svg>
+        </span>
+        <span class="logo-words">
+          <span class="logo-main">BUILD EMPIRE</span>
+          <span class="logo-tag">GLOBAL DEVELOPMENT</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#properties" class="nav-link">Properties</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#architecture" class="nav-link">Architecture</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn-gold-solid nav-cta" data-open-consultation="General Executive Consultation">
+          Get Consultation
+        </button>
+        <button type="button" id="open-admin-btn" class="admin-trigger-btn" title="Executive Admin Portal" aria-label="Open Admin Dashboard">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-toggle" aria-label="Toggle Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="mobile-drawer-links">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#properties" class="mobile-link">Properties</a>
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#architecture" class="mobile-link">Architecture</a>
+        <a href="#about" class="mobile-link">About Us</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <button type="button" class="btn-gold-solid mobile-consult-btn" data-open-consultation="Mobile Consultation">
+          Get Consultation
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="hero-bg-layer" id="hero-parallax-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-grid-lines"></div>
+
+    <div class="container hero-content">
+      <div class="hero-badge reveal-stagger">
+        <span class="gold-dot"></span>
+        <span>INTERNATIONAL ARCHITECTURAL & CONSTRUCTION GROUP</span>
+      </div>
+      <h1 class="hero-title reveal-stagger">
+        BUILD EMPIRE<br />
+        <span class="gold-gradient-text">BUILDING THE FUTURE</span>
+      </h1>
+      <p class="hero-subtitle reveal-stagger">
+        We create extraordinary spaces and build exceptional futures.
+      </p>
+      <div class="hero-cta-group reveal-stagger">
+        <a href="#projects" class="btn-gold-solid btn-lg">Explore Projects</a>
+        <button type="button" class="btn-outline-light btn-lg" data-open-consultation="Hero Executive Inquiry">
+          Get Consultation
+        </button>
+      </div>
+
+      <div class="hero-metrics reveal-stagger">
+        <div class="metric-item">
+          <span class="metric-num">$14.8B+</span>
+          <span class="metric-label">Portfolio Valuation</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <span class="metric-num">42</span>
+          <span class="metric-label">Global Skylines</span>
+        </div>
+        <div class="metric-divider"></div>
+        <div class="metric-item">
+          <span class="metric-num">100%</span>
+          <span class="metric-label">Turnkey Precision</span>
+        </div>
+      </div>
+    </div>
+
+    <a href="#projects" class="scroll-cue" aria-label="Scroll down">
+      <span class="scroll-line"></span>
+      <span class="scroll-text">DISCOVER</span>
+    </a>
+  </section>
+
+  <!-- PROJECTS SECTION — 20 SIGNATURE PROJECTS -->
+  <section id="projects" class="section-block dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">ICONIC DEVELOPMENTS</span>
+        <h2 class="section-title">SIGNATURE CONSTRUCTION PROJECTS</h2>
+        <p class="section-desc">
+          Twenty landmark engineering feats across ultra-luxury villas, supertall skyscrapers, master-planned residences, and Class-A commercial towers.
+        </p>
+      </div>
+
+      <!-- Filter & Search Controls -->
+      <div class="control-bar reveal-up">
+        <div class="filter-tabs" id="project-filter-tabs">
+          <button type="button" class="filter-btn active" data-filter="All">All Projects (20)</button>
+          <button type="button" class="filter-btn" data-filter="Luxury Villa">Luxury Villas (5)</button>
+          <button type="button" class="filter-btn" data-filter="Modern Skyscraper">Modern Skyscrapers (5)</button>
+          <button type="button" class="filter-btn" data-filter="Residential Complex">Residential Complexes (5)</button>
+          <button type="button" class="filter-btn" data-filter="Commercial Building">Commercial Buildings (5)</button>
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="project-search-input" placeholder="Search by project or city..." aria-label="Search projects" />
+        </div>
+      </div>
+
+      <!-- Projects Grid -->
+      <div id="projects-grid" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- PROPERTIES SECTION — 20 LUXURY REAL ESTATE LISTINGS -->
+  <section id="properties" class="section-block navy-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">PRIVATE PORTFOLIO</span>
+        <h2 class="section-title">EXCLUSIVE REAL ESTATE COLLECTION</h2>
+        <p class="section-desc">
+          Curated architectural residences available for immediate acquisition across the world’s premier financial and coastal capitals.
+        </p>
+      </div>
+
+      <div class="control-bar reveal-up">
+        <div class="filter-tabs" id="property-filter-tabs">
+          <button type="button" class="filter-btn active" data-prop-filter="All">All Properties (20)</button>
+          <button type="button" class="filter-btn" data-prop-filter="Luxury Villas">Luxury Villas (5)</button>
+          <button type="button" class="filter-btn" data-prop-filter="Apartments">Apartments (5)</button>
+          <button type="button" class="filter-btn" data-prop-filter="Penthouses">Penthouses (5)</button>
+          <button type="button" class="filter-btn" data-prop-filter="Modern Houses">Modern Houses (5)</button>
+        </div>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="property-search-input" placeholder="Search residence or location..." aria-label="Search properties" />
+        </div>
+      </div>
+
+      <!-- Properties Grid -->
+      <div id="properties-grid" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION — 8 CORE SERVICES -->
+  <section id="services" class="section-block dark-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">END-TO-END CAPABILITIES</span>
+        <h2 class="section-title">ARCHITECTURAL & CONSTRUCTION SERVICES</h2>
+        <p class="section-desc">
+          Integrated master-building disciplines engineered to deliver uncompromising structural integrity and bespoke aesthetics.
+        </p>
+      </div>
+
+      <div id="services-grid" class="services-grid"></div>
+    </div>
+  </section>
+
+  <!-- ARCHITECTURE GALLERY SECTION -->
+  <section id="architecture" class="section-block slate-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">DESIGN ATELIER</span>
+        <h2 class="section-title">ARCHITECTURAL MASTERWORKS GALLERY</h2>
+        <p class="section-desc">
+          Explore our parametric 3D visualizations, sculptural villas, bespoke interiors, high-rise blueprints, and monumental facades.
+        </p>
+      </div>
+
+      <div class="filter-tabs center-tabs reveal-up" id="arch-filter-tabs">
+        <button type="button" class="filter-btn active" data-arch-filter="All">All Works</button>
+        <button type="button" class="filter-btn" data-arch-filter="3D Architecture">3D Architecture</button>
+        <button type="button" class="filter-btn" data-arch-filter="Modern Villas">Modern Villas</button>
+        <button type="button" class="filter-btn" data-arch-filter="Luxury Interiors">Luxury Interiors</button>
+        <button type="button" class="filter-btn" data-arch-filter="Building Designs">Building Designs</button>
+        <button type="button" class="filter-btn" data-arch-filter="Exterior Projects">Exterior Projects</button>
+      </div>
+
+      <div id="architecture-grid" class="arch-masonry-grid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about" class="section-block dark-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual reveal-up">
+          <div class="about-img-frame">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80" alt="BUILD EMPIRE Global Headquarters" loading="lazy" />
+            <div class="about-floating-badge">
+              <span class="badge-year">EST. 1998</span>
+              <span class="badge-caption">28 Years of Global Architectural Dominance</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-narrative reveal-up">
+          <span class="section-eyebrow">HERITAGE & VISION</span>
+          <h2 class="section-title left-align">CRAFTING MONUMENTS THAT DEFINE GENERATIONS</h2>
+          <p class="about-lead">
+            Founded in 1998, BUILD EMPIRE has evolved from an elite European structural engineering practice into a powerhouse international construction, architectural design, and ultra-luxury real estate conglomerate.
+          </p>
+
+          <div class="mission-pillars">
+            <div class="pillar-card">
+              <h4>Our Mission</h4>
+              <p>To engineer timeless architectural landmarks combining sustainable smart-building technology, rare natural materials, and flawless structural safety.</p>
+            </div>
+            <div class="pillar-card">
+              <h4>Strategic Goals</h4>
+              <p>Deliver zero-defect turnkey developments across 5 continents while setting the global benchmark for carbon-neutral supertall engineering.</p>
+            </div>
+          </div>
+
+          <div class="experience-highlight">
+            <strong>Construction Experience:</strong> Over 34 million sq. ft. completed across Dubai, New York, London, Tashkent, Zurich, and Singapore with zero structural delays.
+          </div>
+        </div>
+      </div>
+
+      <!-- Animated Statistics Counters -->
+      <div class="stats-banner reveal-up" id="stats-counter-section">
+        <div class="stat-box">
+          <div class="stat-number" data-target="28" data-suffix="+">0</div>
+          <div class="stat-title">Years of Excellence</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" data-target="185" data-suffix="+">0</div>
+          <div class="stat-title">Completed Landmarks</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" data-target="42" data-suffix="">0</div>
+          <div class="stat-title">International Cities</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-number" data-target="99" data-suffix="%">0</div>
+          <div class="stat-title">Client Satisfaction</div>
+        </div>
+      </div>
+
+      <!-- Executive Leadership Team -->
+      <div class="subsection-block reveal-up">
+        <h3 class="subsection-title">EXECUTIVE LEADERSHIP TEAM</h3>
+        <div class="team-grid">
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=700&q=80" alt="Alexander Vance - Founder & CEO" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h4>Alexander Vance</h4>
+              <span>Founder & Chief Executive Officer</span>
+              <p>28+ years leading supertall skyscrapers and sovereign real estate developments.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=700&q=80" alt="Elena Rostova - Chief Architect" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h4>Elena Rostova</h4>
+              <span>Chief Principal Architect</span>
+              <p>RIBA Fellow renowned for parametric glass facades and ultra-luxury private estates.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=700&q=80" alt="Marcus Sterling - VP Structural Engineering" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h4>Marcus Sterling</h4>
+              <span>VP of Structural Engineering</span>
+              <p>Specialist in seismic-resistant high-rise foundations and sustainable mega-structures.</p>
+            </div>
+          </div>
+          <div class="team-card">
+            <div class="team-photo">
+              <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80" alt="Sophia Al-Mansoor - Director of Global Real Estate" loading="lazy" />
+            </div>
+            <div class="team-info">
+              <h4>Sophia Al-Mansoor</h4>
+              <span>Director of Global Real Estate</span>
+              <p>Advises institutional funds and ultra-high-net-worth private property acquisitions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Global Strategic Partners -->
+      <div class="partners-strip reveal-up">
+        <span class="partners-label">GLOBAL ENGINEERING & MATERIAL PARTNERS</span>
+        <div class="partners-logos">
+          <div class="partner-badge">AETHER STRUCTURAL</div>
+          <div class="partner-badge">KRONOS STEEL & GLASS</div>
+          <div class="partner-badge">VANGUARD ELEVATORS</div>
+          <div class="partner-badge">CARRARA MARBLE GROUP</div>
+          <div class="partner-badge">HELIOS SMART GRID</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="section-block navy-section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <span class="section-eyebrow">GLOBAL HEADQUARTERS</span>
+        <h2 class="section-title">CONNECT WITH BUILD EMPIRE</h2>
+        <p class="section-desc">
+          Schedule a private consultation with our senior architects, investment advisors, and master builders.
+        </p>
+      </div>
+
+      <div class="contact-layout reveal-up">
+        <div class="contact-details-card">
+          <h3>EXECUTIVE CONCIERGE DESK</h3>
+          <p class="contact-sub">Available 24/7 for international developments, private property acquisitions, and architectural commissions.</p>
+
+          <div class="contact-items-list">
+            <a href="tel:+97148897700" class="contact-item-row">
+              <span class="c-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="c-label">Direct Phone</span>
+                <strong class="c-value">+971 4 889 7700</strong>
+              </div>
+            </a>
+
+            <a href="mailto:executive@buildempire.com" class="contact-item-row">
+              <span class="c-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </span>
+              <div>
+                <span class="c-label">Official Email</span>
+                <strong class="c-value">executive@buildempire.com</strong>
+              </div>
+            </a>
+
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="contact-item-row">
+              <span class="c-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </span>
+              <div>
+                <span class="c-label">Instagram</span>
+                <strong class="c-value">@buildempire.global</strong>
+              </div>
+            </a>
+
+            <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="contact-item-row">
+              <span class="c-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </span>
+              <div>
+                <span class="c-label">Telegram Concierge</span>
+                <strong class="c-value">@buildempire_official</strong>
+              </div>
+            </a>
+
+            <div class="contact-item-row">
+              <span class="c-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#D4AF37" stroke-width="1.8">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </span>
+              <div>
+                <span class="c-label">Global Headquarters</span>
+                <strong class="c-value">Empire Tower, Level 88, DIFC, Dubai, UAE</strong>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="btn-gold-solid full-width-btn" data-open-consultation="Contact Desk Direct Request">
+            Request Private Callback
+          </button>
+        </div>
+
+        <div class="contact-map-wrapper">
+          <iframe
+            title="BUILD EMPIRE Headquarters Location"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=55.2700%2C25.2050%2C55.2900%2C25.2200&layer=mapnik&marker=25.2125%2C55.2800"
+            loading="lazy"
+          ></iframe>
+          <div class="map-caption-bar">
+            <span>DIFC Financial District • Empire Tower HQ</span>
+            <a href="https://www.openstreetmap.org/?mlat=25.2125&mlon=55.2800#map=16/25.2125/55.2800" target="_blank" rel="noopener noreferrer">
+              Open Interactive Map ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo">
+          <span class="logo-emblem">
+            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+              <path d="M16 2L29 9.5V22.5L16 30L3 22.5V9.5L16 2Z" stroke="#D4AF37" stroke-width="1.8"/>
+              <path d="M16 8V24M10 12L16 8L22 12M10 20L16 24L22 20" stroke="#D4AF37" stroke-width="1.5"/>
+            </svg>
+          </span>
+          <span class="logo-words">
+            <span class="logo-main">BUILD EMPIRE</span>
+            <span class="logo-tag">BUILDING THE FUTURE</span>
+          </span>
+        </a>
+        <p class="footer-about">
+          International luxury construction, architectural engineering, and bespoke real estate development conglomerate shaping iconic skylines worldwide.
+        </p>
+        <div class="footer-socials">
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram</a>
+          <a href="https://t.me" target="_blank" rel="noopener noreferrer" aria-label="Telegram">Telegram</a>
+          <a href="mailto:executive@buildempire.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects (20)</a></li>
+          <li><a href="#properties">Properties (20)</a></li>
+          <li><a href="#architecture">Architecture Gallery</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Core Services</h4>
+        <ul>
+          <li><a href="#services">Residential Construction</a></li>
+          <li><a href="#services">Commercial Construction</a></li>
+          <li><a href="#services">Architecture Design</a></li>
+          <li><a href="#services">Interior & Exterior Design</a></li>
+          <li><a href="#services">Renovation & Engineering</a></li>
+          <li><a href="#services">Project Management</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Headquarters</h4>
+        <ul class="footer-contact-list">
+          <li>Empire Tower, Level 88, DIFC, Dubai</li>
+          <li><a href="tel:+97148897700">+971 4 889 7700</a></li>
+          <li><a href="mailto:executive@buildempire.com">executive@buildempire.com</a></li>
+          <li>
+            <button type="button" class="footer-admin-link" id="footer-admin-btn">
+              Executive Admin Portal
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 BUILD EMPIRE International Construction Group. All Rights Reserved.</span>
+        <span>ISO 9001 • LEED Platinum Certified Engineering</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: PROJECT DETAILS PAGE / MODAL -->
+  <div id="project-detail-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog modal-xl">
+      <button type="button" class="modal-close-btn" id="close-project-modal" aria-label="Close Project Details">×</button>
+      <div id="project-detail-content"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: CONSULTATION & ORDER FORM (STRICTLY NAME & PHONE) -->
+  <div id="consultation-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog modal-sm">
+      <button type="button" class="modal-close-btn" id="close-consult-modal" aria-label="Close Consultation Modal">×</button>
+      <div class="consult-modal-body">
+        <span class="section-eyebrow">PRIVATE CONCIERGE</span>
+        <h3 class="modal-heading">REQUEST CONSULTATION / ORDER</h3>
+        <p id="consult-context-label" class="consult-target-badge">General Executive Inquiry</p>
+
+        <form id="consultation-form" novalidate>
+          <div class="form-group">
+            <label for="client-name">Full Name *</label>
+            <input type="text" id="client-name" name="clientName" placeholder="Enter your full name" required />
+            <span class="field-error" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="client-phone">Phone Number *</label>
+            <input type="tel" id="client-phone" name="clientPhone" placeholder="+971 50 000 0000" required />
+            <span class="field-error" id="phone-error"></span>
+          </div>
+
+          <button type="submit" class="btn-gold-solid full-width-btn" id="submit-consult-btn">
+            Submit Request
+          </button>
+        </form>
+
+        <div id="consult-success-box" class="success-banner hidden" role="alert">
+          <div class="success-icon">✓</div>
+          <p class="success-message-text">SO‘ROVINGIZ QABUL QILINDI! TEZ ORADA SIZ BILAN BOG‘LANAMIZ.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: ARCHITECTURE LIGHTBOX -->
+  <div id="lightbox-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <button type="button" class="modal-close-btn" id="close-lightbox-modal" aria-label="Close Lightbox">×</button>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="Architectural View" />
+        <div class="lightbox-caption">
+          <span id="lightbox-cat" class="gold-tag"></span>
+          <h4 id="lightbox-title"></h4>
+          <p id="lightbox-desc"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: PROTECTED EXECUTIVE ADMIN DASHBOARD -->
+  <div id="admin-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-dialog modal-xl admin-dialog">
+      <button type="button" class="modal-close-btn" id="close-admin-modal" aria-label="Close Admin Panel">×</button>
+
+      <!-- Admin Login View -->
+      <div id="admin-login-view" class="admin-auth-box">
+        <span class="section-eyebrow">RESTRICTED ACCESS</span>
+        <h3>BUILD EMPIRE EXECUTIVE PORTAL</h3>
+        <p>Authenticate to manage construction projects, real estate listings, pricing, and client inquiries.</p>
+        <form id="admin-login-form" class="admin-auth-form">
+          <div class="form-group">
+            <label for="admin-passcode">Executive Security Passcode</label>
+            <input type="password" id="admin-passcode" placeholder="Enter Passcode (EMPIRE2026)" required />
+            <span class="field-error" id="admin-auth-error"></span>
+          </div>
+          <button type="submit" class="btn-gold-solid full-width-btn">Unlock Dashboard</button>
+        </form>
+        <div class="admin-hint">Authorized Demo Passcode: <strong>EMPIRE2026</strong></div>
+      </div>
+
+      <!-- Admin Authenticated Dashboard View -->
+      <div id="admin-dashboard-view" class="admin-workspace hidden">
+        <div class="admin-topbar">
+          <div>
+            <span class="section-eyebrow">COMMAND CENTER</span>
+            <h3>BUILD EMPIRE — ADMIN DASHBOARD</h3>
+          </div>
+          <div class="admin-topbar-actions">
+            <span id="db-sync-status" class="sync-pill">Backend Connected</span>
+            <button type="button" id="admin-logout-btn" class="btn-outline-light btn-sm">Lock Portal</button>
+          </div>
+        </div>
+
+        <!-- Admin Live KPI Statistics -->
+        <div class="admin-kpi-grid" id="admin-kpi-grid"></div>
+
+        <!-- Admin Navigation Tabs -->
+        <div class="admin-tabs">
+          <button type="button" class="admin-tab-btn active" data-admin-tab="projects-tab">Manage Projects</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="properties-tab">Manage Properties & Prices</button>
+          <button type="button" class="admin-tab-btn" data-admin-tab="inquiries-tab">Client Inquiries</button>
+        </div>
+
+        <!-- Tab 1: Projects Management -->
+        <div id="projects-tab" class="admin-tab-panel active">
+          <div class="admin-split-grid">
+            <form id="admin-add-project-form" class="admin-form-card">
+              <h4 id="project-form-heading">Add New Construction Project</h4>
+              <input type="hidden" id="edit-project-id" />
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Project Name *</label>
+                  <input type="text" id="adm-proj-name" placeholder="e.g. Zenith Crown Tower" required />
+                </div>
+                <div class="form-group">
+                  <label>Category *</label>
+                  <select id="adm-proj-cat">
+                    <option value="Luxury Villa">Luxury Villa</option>
+                    <option value="Modern Skyscraper">Modern Skyscraper</option>
+                    <option value="Residential Complex">Residential Complex</option>
+                    <option value="Commercial Building">Commercial Building</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Location *</label>
+                  <input type="text" id="adm-proj-loc" placeholder="e.g. Dubai Marina, UAE" required />
+                </div>
+                <div class="form-group">
+                  <label>Project Value / Price *</label>
+                  <input type="text" id="adm-proj-price" placeholder="e.g. $420,000,000" required />
+                </div>
+              </div>
+              <div class="form-row-3">
+                <div class="form-group">
+                  <label>Area *</label>
+                  <input type="text" id="adm-proj-area" placeholder="e.g. 95,000 sq.m" required />
+                </div>
+                <div class="form-group">
+                  <label>Floors *</label>
+                  <input type="number" id="adm-proj-floors" placeholder="65" required />
+                </div>
+                <div class="form-group">
+                  <label>Rooms / Units</label>
+                  <input type="text" id="adm-proj-rooms" placeholder="180 Suites" />
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Project Stage</label>
+                  <select id="adm-proj-stage">
+                    <option value="Completed & Delivered">Completed & Delivered</option>
+                    <option value="Structural Topping Out">Structural Topping Out</option>
+                    <option value="Under Active Construction">Under Active Construction</option>
+                    <option value="Architectural Pre-Launch">Architectural Pre-Launch</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label>Architecture Image URL *</label>
+                  <input type="url" id="adm-proj-img" placeholder="https://images.unsplash.com/..." required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Detailed Description *</label>
+                <textarea id="adm-proj-desc" rows="2" placeholder="Architectural specifications and landmark overview..." required></textarea>
+              </div>
+              <div class="admin-form-btns">
+                <button type="submit" class="btn-gold-solid">Save Project</button>
+                <button type="button" id="cancel-edit-project" class="btn-outline-light btn-sm hidden">Cancel Edit</button>
+              </div>
+            </form>
+
+            <div class="admin-list-card">
+              <h4>Active Projects Portfolio (<span id="adm-proj-count">0</span>)</h4>
+              <div id="admin-projects-list" class="admin-scroll-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 2: Properties Management -->
+        <div id="properties-tab" class="admin-tab-panel">
+          <div class="admin-split-grid">
+            <form id="admin-add-property-form" class="admin-form-card">
+              <h4>Add New Real Estate Property</h4>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Property Title *</label>
+                  <input type="text" id="adm-prop-name" placeholder="e.g. Imperial Sky Penthouse" required />
+                </div>
+                <div class="form-group">
+                  <label>Category *</label>
+                  <select id="adm-prop-cat">
+                    <option value="Luxury Villas">Luxury Villas</option>
+                    <option value="Apartments">Apartments</option>
+                    <option value="Penthouses">Penthouses</option>
+                    <option value="Modern Houses">Modern Houses</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label>Price *</label>
+                  <input type="text" id="adm-prop-price" placeholder="e.g. $14,500,000" required />
+                </div>
+                <div class="form-group">
+                  <label>Address *</label>
+                  <input type="text" id="adm-prop-addr" placeholder="e.g. Palm Jumeirah, Dubai" required />
+                </div>
+              </div>
+              <div class="form-row-3">
+                <div class="form-group">
+                  <label>Area *</label>
+                  <input type="text" id="adm-prop-area" placeholder="e.g. 1,150 sq.m" required />
+                </div>
+                <div class="form-group">
+                  <label>Rooms *</label>
+                  <input type="number" id="adm-prop-rooms" placeholder="6" required />
+                </div>
+                <div class="form-group">
+                  <label>Floors *</label>
+                  <input type="number" id="adm-prop-floors" placeholder="2" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label>Property Image URL *</label>
+                <input type="url" id="adm-prop-img" placeholder="https://images.unsplash.com/..." required />
+              </div>
+              <div class="form-group">
+                <label>Description *</label>
+                <textarea id="adm-prop-desc" rows="2" placeholder="Luxury residence features..." required></textarea>
+              </div>
+              <button type="submit" class="btn-gold-solid">Add Property</button>
+            </form>
+
+            <div class="admin-list-card">
+              <h4>Properties & Live Price Editor (<span id="adm-prop-count">0</span>)</h4>
+              <div id="admin-properties-list" class="admin-scroll-list"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tab 3: Client Inquiries -->
+        <div id="inquiries-tab" class="admin-tab-panel">
+          <div class="admin-list-card full-span">
+            <h4>Client Consultation & Property Order Requests (<span id="adm-inq-count">0</span>)</h4>
+            <div id="admin-inquiries-list" class="admin-scroll-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs (App, Auth, Firestore) + Main Application Script -->
+  <script type="module" src="script.js"></script>
+</body>
+</html>
